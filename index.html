@@ -1158,10 +1158,10 @@ function startTalk() {
   stopTimer();
   if (state.timer) {
     let left = state.timer, paused = false;
-    const t = $("timer"), btn = $("timer-toggle");
+    const timerEl = $("timer"), btn = $("timer-toggle");
     const draw = () => {
-      t.textContent = `${Math.floor(left / 60)}:${String(left % 60).padStart(2, "0")}`;
-      t.classList.toggle("low", left <= 30);
+      timerEl.textContent = `${Math.floor(left / 60)}:${String(left % 60).padStart(2, "0")}`;
+      timerEl.classList.toggle("low", left <= 30);
     };
     draw();
     btn.style.display = "";
